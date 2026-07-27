@@ -28,13 +28,13 @@ My first Git repository — learning version control basics.
 
 ## 📊 GitHub Stats
 
-![Subham's GitHub stats](https://github-readme-stats.vercel.app/api?username=Subham-531&show_icons=true&theme=tokyonight)
+![Subham's GitHub stats](https://github-readme-stats.vercel.app/api?username=Subham-531&show_icons=true&theme=radical&hide_border=true&count_private=true)
 
 ---
 
 ## 🔥 GitHub Streak
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Subham-531&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Subham-531&theme=radical&hide_border=true)
 
 ---
 
