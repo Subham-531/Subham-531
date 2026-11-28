@@ -111,28 +111,19 @@
 
 <div align="center">
 
+[![Retrivo](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Retrivo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/Retrivo)
+[![MargDarshak](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=MargDarshak&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/MargDarshak)
+[![Oil-Spill](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Oil-Spill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/Oil-Spill)
 [![DSA_Project](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=DSA_Project&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/DSA_Project)
-[![Sample](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Sample&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/Sample)
 
 </div>
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| **[DSA_Project](https://github.com/Subham-531/DSA_Project)** | Practice repo for data structures and algorithms | `DSA` `C++` `Java` |
-| **[Sample](https://github.com/Subham-531/Sample)** | My first Git repository — learning version control basics | `Git` `GitHub` |
-| **MuseTrayApp — v1.1.0** | Cross-platform desktop tray app — runs on macOS & Windows, global hotkey, menu-bar / system-tray control, launch at login | `Electron` `JavaScript` `macOS` `Windows` |
-| **Private Moodle Examination Lab** | Private exam course with a Safe Exam Browser ADSA exam — 1 Merge Sort coding question, full-screen secure mode, student enrolment | `Moodle` `Safe Exam Browser` `ADSA` |
-
-<details>
-<summary><b>🔍 More about these projects — click to expand</b></summary>
-
-<br>
-
-- **MuseTrayApp v1.1.0** — converted from Windows-only to Mac + Windows, with `install.command` / `install.sh`, `icon.icns`, and `npm run dist:mac / dist:win / dist:all`.
-- **Moodle Examination Lab** — "Subham's Private Examination Lab" (SUBHAM-EXAM) on MoodleCloud, with an ADSA Merge Sort exam, Safe Exam Browser, and enrolled students.
-- **DSA_Project** — my ongoing DSA practice, growing as I solve more problems.
-
-</details>
+| **[Retrivo](https://github.com/Subham-531/Retrivo)** | Smart campus lost & found matcher — students file lost/found reports, a 5-tier rule-based engine scores matches 0–100%, then claims are verified with proof and in-app chat, and handover is recorded in an ACID transaction | `Java 21` `Spring Boot` `MySQL` `JWT` `Chart.js` |
+| **[MargDarshak](https://github.com/Subham-531/MargDarshak)** | Indian highway navigation engine — turns India's national highway grid into a weighted graph of 135+ cities and 207+ roads, then finds the shortest / fastest route with Dijkstra's algorithm built from scratch, plus multi-stop trip planning | `TypeScript` `React` `Vite` `Node.js` `Express` `Dijkstra` |
+| **[Oil-Spill](https://github.com/Subham-531/Oil-Spill)** | Oil spill detection & vessel attribution system (SIH #26143, NTRO) — detects spills in Sentinel-1 SAR imagery with a U-Net model, traces them back to their origin with ocean-drift simulation, and ranks suspect vessels from AIS data with explainable scores | `Python` `FastAPI` `React` `U-Net` `OpenDrift` `Docker` |
+| **[DSA_Project](https://github.com/Subham-531/DSA_Project)** | Interactive data structure visualizer — watch Linked List, Stack and Queue operations come alive with animations, sound, step-by-step mode and live stats, with the original C++ program included | `HTML` `CSS` `JavaScript` `C++` |
 
 ---
 
