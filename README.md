@@ -1,12 +1,12 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:0e7490,50:0891b2,100:06b6d4&height=240&section=header&text=SUBHAM%20KUMAR&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20B.Tech%20CSE%20%40%20Chandigarh%20University&descAlignY=58&descSize=20&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=rounded&color=0:7c3aed,50:8b5cf6,100:a78bfa&height=240&section=header&text=SUBHAM%20KUMAR&fontSize=62&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20B.Tech%20CSE%20%40%20Chandigarh%20University&descAlignY=58&descSize=20&animation=fadeIn)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=06B6D4&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B%2C+I'm+Subham+Kumar;Software+Developer;B.Tech+CSE+%40+Chandigarh+University;DSA+%E2%80%A2+Java+%E2%80%A2+SQL+%E2%80%A2+Full-Stack+Learner)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=640&lines=Hi+%F0%9F%91%8B%2C+I'm+Subham+Kumar;Software+Developer;B.Tech+CSE+%40+Chandigarh+University;DSA+%E2%80%A2+Java+%E2%80%A2+SQL+%E2%80%A2+Full-Stack+Learner)](https://git.io/typing-svg)
 
-![Profile Views](https://komarev.com/ghpvc/?username=Subham-531&label=Profile%20views&color=0891b2&style=flat)
-![GitHub Followers](https://img.shields.io/github/followers/Subham-531?label=Followers&style=flat&color=0891b2)
-![GitHub Stars](https://img.shields.io/github/stars/Subham-531?label=Stars&style=flat&color=0891b2)
+![Profile Views](https://komarev.com/ghpvc/?username=Subham-531&label=Profile%20views&color=7c3aed&style=flat)
+![GitHub Followers](https://img.shields.io/github/followers/Subham-531?label=Followers&style=flat&color=7c3aed)
+![GitHub Stars](https://img.shields.io/github/stars/Subham-531?label=Stars&style=flat&color=7c3aed)
 
 [**About**](#-about-me) · [**Skills**](#️-tech-stack) · [**Projects**](#-featured-projects) · [**Stats**](#-github-stats) · [**Connect**](#-connect-with-me)
 
@@ -111,10 +111,10 @@
 
 <div align="center">
 
-[![Retrivo](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Retrivo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee)](https://github.com/Subham-531/Retrivo)
-[![MargDarshak](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=MargDarshak&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee)](https://github.com/Subham-531/MargDarshak)
-[![Oil-Spill](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Oil-Spill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee)](https://github.com/Subham-531/Oil-Spill)
-[![DSA_Project](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=DSA_Project&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee)](https://github.com/Subham-531/DSA_Project)
+[![Retrivo](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Retrivo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/Retrivo)
+[![MargDarshak](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=MargDarshak&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/MargDarshak)
+[![Oil-Spill](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Oil-Spill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/Oil-Spill)
+[![DSA_Project](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=DSA_Project&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/DSA_Project)
 
 </div>
 
@@ -131,10 +131,10 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Subham-531&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=22d3ee)
-![GitHub Streak](https://streak-stats.demolab.com?user=Subham-531&theme=tokyonight&hide_border=true&background=0D1117&ring=22d3ee&fire=22d3ee&currStreakLabel=22d3ee)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Subham-531&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)
+![GitHub Streak](https://streak-stats.demolab.com?user=Subham-531&theme=tokyonight&hide_border=true&background=0D1117&ring=a78bfa&fire=a78bfa&currStreakLabel=a78bfa)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Subham-531&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Subham-531&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa)
 
 </div>
 
@@ -186,7 +186,7 @@
 
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:06b6d4,50:0891b2,100:0e7490&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:a78bfa,50:8b5cf6,100:7c3aed&height=120&section=footer)
 
 **Always learning. Always building. 🚀**
 
