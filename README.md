@@ -8,7 +8,7 @@
 ![GitHub Followers](https://img.shields.io/github/followers/Subham-531?label=Followers&style=flat&color=7c3aed)
 ![GitHub Stars](https://img.shields.io/github/stars/Subham-531?label=Stars&style=flat&color=7c3aed)
 
-[**About**](#-about-me) · [**Skills**](#️-tech-stack) · [**Projects**](#-featured-projects) · [**Stats**](#-github-stats) · [**Activity**](#-my-activity) · [**Connect**](#-connect-with-me)
+[**About**](#-about-me) · [**Skills**](#️-tech-stack) · [**Projects**](#-featured-projects) · [**Stats**](#-github-stats) · [**Connect**](#-connect-with-me)
 
 </div>
 
@@ -167,21 +167,11 @@
 
 ---
 
-## 📈 My Activity
-
-<div align="center">
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Subham-531&theme=tokyo-night&hide_border=true&area=true)
-
-</div>
-
----
-
 ## 🧊 3D Contribution Graph
 
 <div align="center">
 
-![3D Contribution Graph](https://raw.githubusercontent.com/Subham-531/Subham-531/output-3d/profile-3d-contrib/profile-night-rainbow.svg)
+![3D Contribution Graph](https://raw.githubusercontent.com/Subham-531/Subham-531/output-3d/profile-night-rainbow.svg)
 
 </div>
 
