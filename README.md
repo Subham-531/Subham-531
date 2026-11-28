@@ -6,6 +6,9 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Subham-531&label=Profile%20views&color=7c3aed&style=flat)
 ![GitHub Followers](https://img.shields.io/github/followers/Subham-531?label=Followers&style=flat&color=7c3aed)
+![GitHub Stars](https://img.shields.io/github/stars/Subham-531?label=Stars&style=flat&color=7c3aed)
+
+[**About**](#-about-me) · [**Skills**](#️-tech-stack) · [**Projects**](#-featured-projects) · [**Stats**](#-github-stats) · [**Activity**](#-my-activity) · [**Connect**](#-connect-with-me)
 
 </div>
 
@@ -20,6 +23,18 @@
 - 🎯 Currently building real projects while strengthening core CS fundamentals
 - 🤝 Open to collaborating on high-impact projects and learning in public
 
+<details>
+<summary><b>💡 Click to know more about me</b></summary>
+
+<br>
+
+- 🎯 **Ask me about:** DSA, Java, SQL, DBMS, OOP
+- 🌱 **Currently learning:** Full-Stack Development — Node.js, Express, MongoDB, React
+- ⚡ **Fun fact:** I completed two full CodeChef courses at 100% — OOPS (15/15) and ADSA (25/25)
+- 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/subham-kumar-6b2b29216) or [25bcs10111@cuchd.in](mailto:25bcs10111@cuchd.in)
+
+</details>
+
 ---
 
 ## 🧭 Currently Focused On
@@ -32,9 +47,26 @@
 ▸ Writing cleaner, documented, production-minded code
 ```
 
+<details>
+<summary><b>📚 What I'm learning next — click to expand</b></summary>
+
+<br>
+
+- System Design basics
+- REST APIs & authentication
+- More full-stack projects with React + Node.js
+- Open-source contributions
+
+</details>
+
 ---
 
 ## 🛠️ Tech Stack
+
+<details open>
+<summary><b>👨‍💻 Click to expand / collapse my tech stack</b></summary>
+
+<br>
 
 **Languages**
 
@@ -69,6 +101,8 @@
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+</details>
+
 ---
 
 ## 🏆 Highlights
@@ -81,9 +115,24 @@
 
 > These are university-assigned CodeChef courses — completed question-by-question, verified before submitting.
 
+<div align="center">
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Subham-531&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
+
+</div>
+
 ---
 
 ## 🚀 Featured Projects
+
+> 👆 **Click any project card below to open it.**
+
+<div align="center">
+
+[![DSA_Project](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=DSA_Project&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/DSA_Project)
+[![Sample](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Sample&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=a78bfa)](https://github.com/Subham-531/Sample)
+
+</div>
 
 | Project | What it does | Stack |
 | --- | --- | --- |
@@ -91,6 +140,17 @@
 | **[Sample](https://github.com/Subham-531/Sample)** | My first Git repository — learning version control basics | `Git` `GitHub` |
 | **MuseTrayApp — v1.1.0** | Cross-platform desktop tray app — runs on macOS & Windows, global hotkey, menu-bar / system-tray control, launch at login | `Electron` `JavaScript` `macOS` `Windows` |
 | **Private Moodle Examination Lab** | Private exam course with a Safe Exam Browser ADSA exam — 1 Merge Sort coding question, full-screen secure mode, student enrolment | `Moodle` `Safe Exam Browser` `ADSA` |
+
+<details>
+<summary><b>🔍 More about these projects — click to expand</b></summary>
+
+<br>
+
+- **MuseTrayApp v1.1.0** — converted from Windows-only to Mac + Windows, with `install.command` / `install.sh`, `icon.icns`, and `npm run dist:mac / dist:win / dist:all`.
+- **Moodle Examination Lab** — "Subham's Private Examination Lab" (SUBHAM-EXAM) on MoodleCloud, with an ADSA Merge Sort exam, Safe Exam Browser, and enrolled students.
+- **DSA_Project** — my ongoing DSA practice, growing as I solve more problems.
+
+</details>
 
 ---
 
@@ -107,6 +167,26 @@
 
 ---
 
+## 📈 My Activity
+
+<div align="center">
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Subham-531&theme=tokyo-night&hide_border=true&area=true)
+
+</div>
+
+---
+
+## 🧊 3D Contribution Graph
+
+<div align="center">
+
+![3D Contribution Graph](https://raw.githubusercontent.com/Subham-531/Subham-531/output-3d/profile-3d-contrib/profile-night-rainbow.svg)
+
+</div>
+
+---
+
 ## 🐍 Contribution Graph
 
 <div align="center">
@@ -115,15 +195,29 @@
 
 </div>
 
-> The snake above only appears after you add the Snake workflow — see `SETUP.md` in this folder. It updates automatically once set up.
+---
+
+<div align="center">
+
+![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+
+*Refresh the page for a new quote ☝️*
+
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
+<div align="center">
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subham-kumar-6b2b29216)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Subham-531)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:25bcs10111@cuchd.in)
+
+**Let's build something together — drop me a message! 👋**
+
+</div>
 
 ---
 
@@ -132,5 +226,7 @@
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e1b4b,100:0f172a&height=120&section=footer)
 
 **Always learning. Always building. 🚀**
+
+[⬆ Back to top](#)
 
 </div>
