@@ -105,24 +105,6 @@
 
 ---
 
-## 🏆 Highlights
-
-| Achievement | Details |
-| --- | --- |
-| **CodeChef — OOPS** | **100% complete** · 15/15 problems · Java, JDBC, Swing |
-| **CodeChef — ADSA** | **100% complete** · 25/25 problems · Algorithms & Data Structures |
-| **CodeChef — DBMS** | **98% complete** · SQL, MySQL, Java + JDBC |
-
-> These are university-assigned CodeChef courses — completed question-by-question, verified before submitting.
-
-<div align="center">
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Subham-531&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4)
-
-</div>
-
----
-
 ## 🚀 Featured Projects
 
 > 👆 **Click any project card below to open it.**
