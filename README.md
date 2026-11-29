@@ -31,7 +31,7 @@
 - 🎯 **Ask me about:** DSA, Java, SQL, DBMS, OOP
 - 🌱 **Currently learning:** Full-Stack Development — Node.js, Express, MongoDB, React
 - ⚡ **Fun fact:** I completed two full CodeChef courses at 100% — OOPS (15/15) and ADSA (25/25)
-- 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/subham-kumar-6b2b29216) or [25bcs10111@cuchd.in](mailto:25bcs10111@cuchd.in)
+- 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/subham-kumar-6b2b29216) or [subhamkumar21112006@gmail.com](mailto:subhamkumar21112006@gmail.com)
 
 </details>
 
@@ -176,7 +176,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subham-kumar-6b2b29216)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Subham-531)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:25bcs10111@cuchd.in)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:subhamkumar21112006@gmail.com)
 
 **Let's build something together — drop me a message! 👋**
 
