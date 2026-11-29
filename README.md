@@ -158,7 +158,7 @@
 </td>
 <td width="50%">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Subham-531&hide_border=true&background=0D1117&ring=94a3b8&fire=94a3b8&currStreakLabel=94a3b8&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9&stroke=30363d)
+![GitHub Streak](https://streak-stats.demolab.com?user=Subham-531&hide_border=true&background=0D1117&ring=94a3b8&fire=94a3b8&currStreakNum=ffffff&currStreakLabel=94a3b8&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9&stroke=30363d)
 
 </td>
 </tr>
