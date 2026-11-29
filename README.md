@@ -111,10 +111,10 @@
 
 <div align="center">
 
-[![Retrivo](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Retrivo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8)](https://github.com/Subham-531/Retrivo)
-[![MargDarshak](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=MargDarshak&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8)](https://github.com/Subham-531/MargDarshak)
-[![Oil-Spill](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Oil-Spill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8)](https://github.com/Subham-531/Oil-Spill)
-[![DSA_Project](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=DSA_Project&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8)](https://github.com/Subham-531/DSA_Project)
+[![Retrivo](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Retrivo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&v=2)](https://github.com/Subham-531/Retrivo)
+[![MargDarshak](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=MargDarshak&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&v=2)](https://github.com/Subham-531/MargDarshak)
+[![Oil-Spill](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Oil-Spill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&v=2)](https://github.com/Subham-531/Oil-Spill)
+[![DSA_Project](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=DSA_Project&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&v=2)](https://github.com/Subham-531/DSA_Project)
 
 </div>
 
