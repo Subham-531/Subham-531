@@ -109,14 +109,32 @@
 
 > 👆 **Click any project card below to open it.**
 
-<div align="center">
+<table align="center">
+<tr>
+<td>
 
-[![Retrivo](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Retrivo&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&v=2)](https://github.com/Subham-531/Retrivo)
-[![MargDarshak](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=MargDarshak&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&v=2)](https://github.com/Subham-531/MargDarshak)
-[![Oil-Spill](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Oil-Spill&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&v=2)](https://github.com/Subham-531/Oil-Spill)
-[![DSA_Project](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=DSA_Project&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&v=2)](https://github.com/Subham-531/DSA_Project)
+[![Retrivo](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Retrivo&hide_border=false&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&text_color=c9d1d9&border_color=30363d&v=3)](https://github.com/Subham-531/Retrivo)
 
-</div>
+</td>
+<td>
+
+[![MargDarshak](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=MargDarshak&hide_border=false&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&text_color=c9d1d9&border_color=30363d&v=3)](https://github.com/Subham-531/MargDarshak)
+
+</td>
+</tr>
+<tr>
+<td>
+
+[![Oil-Spill](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=Oil-Spill&hide_border=false&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&text_color=c9d1d9&border_color=30363d&v=3)](https://github.com/Subham-531/Oil-Spill)
+
+</td>
+<td>
+
+[![DSA_Project](https://github-readme-stats.vercel.app/api/pin/?username=Subham-531&repo=DSA_Project&hide_border=false&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&text_color=c9d1d9&border_color=30363d&v=3)](https://github.com/Subham-531/DSA_Project)
+
+</td>
+</tr>
+</table>
 
 | Project | What it does | Stack |
 | --- | --- | --- |
@@ -131,10 +149,22 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Subham-531&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8)
-![GitHub Streak](https://streak-stats.demolab.com?user=Subham-531&theme=tokyonight&hide_border=true&background=0D1117&ring=94a3b8&fire=94a3b8&currStreakLabel=94a3b8)
+<table>
+<tr>
+<td width="50%">
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Subham-531&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=94a3b8)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Subham-531&show_icons=true&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&text_color=c9d1d9&border_color=30363d)
+
+</td>
+<td width="50%">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Subham-531&hide_border=true&background=0D1117&ring=94a3b8&fire=94a3b8&currStreakLabel=94a3b8&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9&stroke=30363d)
+
+</td>
+</tr>
+</table>
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Subham-531&layout=compact&hide_border=true&bg_color=0d1117&title_color=94a3b8&text_color=c9d1d9&border_color=30363d)
 
 </div>
 
@@ -162,7 +192,7 @@
 
 <div align="center">
 
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+![Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
 
 *Refresh the page for a new quote ☝️*
 
