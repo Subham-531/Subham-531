@@ -15,7 +15,7 @@ jobs:
           github_user_name: Subham-531
           outputs: |
             dist/snake.svg
-            dist/snake-dark.svg
+            dist/snake-dark.svg?palette=github-dark
             dist/ocean.gif
       - uses: crazy-max/ghaction-github-pages@v4
         with:
