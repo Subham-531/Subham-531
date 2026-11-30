@@ -184,7 +184,11 @@
 
 <div align="center">
 
-![GitHub Contribution Snake](https://raw.githubusercontent.com/Subham-531/Subham-531/output/snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Subham-531/Subham-531/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Subham-531/Subham-531/output/snake.svg" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Subham-531/Subham-531/output/snake-dark.svg" />
+</picture>
 
 </div>
 
