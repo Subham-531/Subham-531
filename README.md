@@ -30,7 +30,6 @@
 
 - 🎯 **Ask me about:** DSA, Java, SQL, DBMS, OOP
 - 🌱 **Currently learning:** Full-Stack Development — Node.js, Express, MongoDB, React
-- ⚡ **Fun fact:** I completed two full CodeChef courses at 100% — OOPS (15/15) and ADSA (25/25)
 - 📫 **How to reach me:** [LinkedIn](https://www.linkedin.com/in/subham-kumar-6b2b29216) or [subhamkumar21112006@gmail.com](mailto:subhamkumar21112006@gmail.com)
 
 </details>
