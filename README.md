@@ -219,7 +219,7 @@
 
 <div align="center">
 
-![Footer](https://capsule-render.vercel.app/api?type=rounded&color=0:64748b,50:1e293b,100:020617&height=120&section=footer)
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer)
 
 **Always learning. Always building. 🚀**
 
