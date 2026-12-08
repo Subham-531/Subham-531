@@ -19,9 +19,9 @@
 - 💻 **B.Tech Computer Science & Engineering** student at **Chandigarh University** — Semester 3
 - 📍 Based in **Mohali, Punjab**
 - 🚀 Focused on **Data Structures & Algorithms, Java, SQL / DBMS, and Full-Stack Development**
-- 🧠 I like turning complex problems into simple, clean, working solutions
-- 🎯 Currently building real projects while strengthening core CS fundamentals
-- 🤝 Open to collaborating on high-impact projects and learning in public
+- 🧠 I like turning complex problems into simple, clean, working solutions.
+- 🎯 Currently building real projects while strengthening core CS fundamentals.
+- 🤝 Open to collaborating on high-impact projects and learning in public.
 
 <details>
 <summary><b>💡 Click to know more about me</b></summary>
