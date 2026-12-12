@@ -143,6 +143,19 @@
 | **[DSA_Project](https://github.com/Subham-531/DSA_Project)** | Interactive data structure visualizer — watch Linked List, Stack and Queue operations come alive with animations, sound, step-by-step mode and live stats, with the original C++ program included | `HTML` `CSS` `JavaScript` `C++` |
 
 ---
+## 🤝 Open Source Contributions
+
+I contribute to open-source projects I learn from — fixing bugs, improving docs, and shipping small, focused pull requests.
+
+| Project | Contribution | Status |
+| --- | --- | --- |
+| **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp/pull/71853)** | [#71853](https://github.com/freeCodeCamp/freeCodeCamp/pull/71853) — Clarified nullish coalescing in the curriculum | ✅ Merged |
+| **[ClickHouse Java Client](https://github.com/ClickHouse/clickhouse-java/pull/3660)** | [#3660](https://github.com/ClickHouse/clickhouse-java/pull/3660) — Retry unresolvable endpoints / Routing fault cause (fixes #3504) | 🟡 Open |
+| **[CycloneDX Core Java](https://github.com/CycloneDX/cyclonedx-core-java/pull/1007)** | [#1007](https://github.com/CycloneDX/cyclonedx-core-java/pull/1007) — BomLink validation (fixes #1002) | 🟡 Open |
+| **[HAPI FHIR JPA Server Starter](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1025)** | [#1025](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1025) — Cap `max_page_size` (fixes #1024) | 🟡 Open |
+| **[DigitalOcean dots](https://github.com/digitalocean/dots/pull/306)** | [#306](https://github.com/digitalocean/dots/pull/306) — Fixed README `FetchRequestAdapter` import (fixes #261) | 🟡 Open |
+
+---
 
 ## 📊 GitHub Stats
 
