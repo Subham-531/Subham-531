@@ -155,7 +155,6 @@ I contribute to open-source projects I learn from — fixing bugs, improving doc
 | **[CycloneDX Core Java](https://github.com/CycloneDX/cyclonedx-core-java/pull/1010)** | [#1010](https://github.com/CycloneDX/cyclonedx-core-java/pull/1010) — fix: do not resolve a license URL shared by multiple licenses | 🟡 Open |
 | **[CycloneDX Core Java](https://github.com/CycloneDX/cyclonedx-core-java/pull/1007)** | [#1007](https://github.com/CycloneDX/cyclonedx-core-java/pull/1007) — BomLink validation (fixes #1002) | 🟡 Open |
 | **[HAPI FHIR JPA Server Starter](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1025)** | [#1025](https://github.com/hapifhir/hapi-fhir-jpaserver-starter/pull/1025) — Cap `max_page_size` (fixes #1024) | 🟡 Open |
-| **[DigitalOcean dots](https://github.com/digitalocean/dots/pull/306)** | [#306](https://github.com/digitalocean/dots/pull/306) — Fixed README `FetchRequestAdapter` import (fixes #261) | 🟡 Open |
 
 ---
 
