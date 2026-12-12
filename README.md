@@ -166,18 +166,18 @@ I contribute to open-source projects I learn from — fixing bugs, improving doc
 <tr>
 <td width="50%">
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Subham-531&show_icons=true&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&text_color=c9d1d9&border_color=30363d)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Subham-531&show_icons=true&hide_border=true&bg_color=0d1117&title_color=94a3b8&icon_color=94a3b8&text_color=c9d1d9&border_color=30363d&v=20261212b)
 
 </td>
 <td width="50%">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Subham-531&hide_border=true&background=0D1117&ring=94a3b8&fire=94a3b8&currStreakNum=ffffff&currStreakLabel=94a3b8&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9&stroke=30363d)
+![GitHub Streak](https://streak-stats.demolab.com?user=Subham-531&hide_border=true&background=0D1117&ring=94a3b8&fire=94a3b8&currStreakNum=ffffff&currStreakLabel=94a3b8&sideNums=c9d1d9&sideLabels=c9d1d9&dates=c9d1d9&stroke=30363d&v=20261212b)
 
 </td>
 </tr>
 </table>
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Subham-531&layout=compact&hide_border=true&bg_color=0d1117&title_color=94a3b8&text_color=c9d1d9&border_color=30363d)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Subham-531&layout=compact&hide_border=true&bg_color=0d1117&title_color=94a3b8&text_color=c9d1d9&border_color=30363d&v=20261212b)
 
 </div>
 
